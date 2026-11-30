@@ -45,8 +45,8 @@ estudiar: cuando pido resolver algo, quiero aprender a hacerlo como lo pide la c
 
 | Materia | Teoría de la cátedra | Ejercitación | Resúmenes / guías propias | Parciales |
 | --- | --- | --- | --- | --- |
-| Análisis Matemático (IAM, comisión M1) | `teoria/Material de lectura/definiciones y propiedades practica N.pdf`, `teoria/Pases de diapositivas M1/`, apuntes de Ceretani y Comas | `practicas/N) ....pdf` | `Teoria-2do-parcial.md`, `Formulario.md`, `Limites-Trucos.md`, `guia-2do-parcial.md` | `Parciales/<N> parcial/` (`para resolver/` y `otros/` con resueltos) |
-| Química General | `Quimica/practicas/teoria/` (clases en PDF), `Tabla termodinamica.pdf` | `practicas/SERIE N_2C_2026.pdf`, `Laboratorio/` | `Resumen-Serie-N.md`, `Resumen-Parcial-N.md`, `guia-2do-parcial.md` | `Parciales/Nª Parcial/` (`Para resolver/`, `Resueltos/`) |
+| Análisis Matemático (IAM, comisión M1) | `teoria/Material de lectura/definiciones y propiedades practica N.pdf`, `teoria/Pases de diapositivas M1/`, apuntes de Ceretani y Comas | `practicas/N) ....pdf` | `Teoria-2do-parcial.md`, `Formulario.md`, `Limites-Trucos.md`, `guia-2do-parcial.md`, `guia-final.md` | `Parciales/<N> parcial/` y `Finales - IAM/` (`para resolver/` y `otros/` con resueltos) |
+| Química General | `Quimica/practicas/teoria/` (clases en PDF), `Tabla termodinamica.pdf` | `practicas/SERIE N_2C_2026.pdf`, `Laboratorio/` | `Resumen-Serie-N.md`, `Resumen-Parcial-N.md`, `guia-2do-parcial.md`, `guia-final.md` | `Parciales/Nª Parcial/` y `Finales - QG/` (`Para resolver/`, `Resueltos/`) |
 | Física I | `Fisica-I/apuntes/<N-tema>/` | `practicas/Guias de Problemas.pdf` | — | — |
 | CTS | `CTS/Contenidos/Unidad-N/` | — | `Resumenes-unidad-N.md`, `Resumen-Parcial-Conceptos.md`, `Guia-Estudio-Parcial-1.md`, `Parciales-Resueltos.md` | `Parciales/` (imágenes) |
 
