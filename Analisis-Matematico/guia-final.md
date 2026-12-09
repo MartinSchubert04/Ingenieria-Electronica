@@ -144,7 +144,7 @@ son solo la consigna; algunas tienen correcciones encima.
 ### Prioridad alta — formato actual (2022–2025), del más difícil al más fácil
 
 - [ ] **1. `2024-12-17 Final.jpeg`** — el más difícil. Dominio con
-      $\sqrt{x^2+3} - 2x$ y $\ln(20-x)$ y asíntotas horizontales en los dos infinitos,
+      $\sqrt{x^2+3} - 2x$ y $\ln(20-x)$ y asíntota horizontal (solo en $-\infty$: el dominio termina en 20),
       tangente paralela a $y = 11x$ conociendo solo $k'(x) = 2^{x^2}$, sucesión con
       $(-1)^n$, $\sqrt[3]{x^2}\ln(x)$ en $0^+$, $f'(x) = \ln(x^2 - 2x + 1)$ con un punto
       no derivable y "¿para qué $k$ la ecuación $f(x) = k$ tiene una sola solución?", y el
@@ -256,10 +256,48 @@ con $k$, estudio desde la fórmula).
 
 ---
 
+## Videos de sucesiones
+
+Están en español y ordenados como la práctica 4. Se verificó que existen, con su título y
+su canal (diciembre 2026), pero no se revisaron paso por paso contra el método de la
+cátedra.
+
+- **Usá la notación de la cátedra:** "cero por acotada", "límite generalizado de potencias"
+  y los criterios de Cauchy y D'Alembert de la diapositiva 22.
+- **Videos de España:** los de lasmatematicas.es, Matemático Compulsivo y Casa Hipatia
+  resuelven los $1^\infty$ con la fórmula $e^{\lim b_n (a_n - 1)}$. En el final, llevá el
+  límite a la forma $(1 + 1/x)^x$, como en la práctica 4, ejercicio 9.
+- **Sucesiones, no series:** muchos videos de "D'Alembert" son de **series**, que no entran.
+  Los de abajo son de límites de sucesiones.
+- **Cómo verlos:** pausá en el enunciado, resolvelo y después compará.
+
+⭐ = si hay poco tiempo, mirá solo estos.
+
+| Tema | Video | Canal | Para qué sirve |
+| --- | --- | --- | --- |
+| Base | [Sucesiones: propiedades de los límites](https://www.youtube.com/watch?v=LRPCX-eJ4n8) | Pizarrón Verde | Álgebra de límites y "dividir por el que manda" (P4, ej. 6). |
+| Cero por acotada | ⭐ [Sucesiones: propiedad cero por acotado](https://www.youtube.com/watch?v=DueQs259_Oc) | Pizarrón Verde | El ejercicio 3 b) del final, con $\operatorname{sen}(n)$, $\cos(n)$ o $(-1)^n$ (P4, ej. 7). |
+| Cero por acotada | [Límite de sucesiones: propiedad "cero por acotada"](https://www.youtube.com/watch?v=n7mPcl3QaRo) | Carlos Fuentes | Tres ejemplos más, con el mismo nombre que usa la cátedra. |
+| Sándwich | [Sucesiones: propiedad del sándwich](https://www.youtube.com/watch?v=_47Y_ZD4g4I) | Pizarrón Verde | P4, ej. 11. |
+| Sándwich | [Límite de sucesiones con el teorema del sándwich](https://www.youtube.com/watch?v=qGdPuIR9hHk) | Pablo Borsoi - Mate Tutoriales | Un ejercicio de guía resuelto. |
+| Cauchy y D'Alembert | ⭐ [Criterios de Cauchy y de D'Alembert (1 de 3)](https://www.youtube.com/watch?v=eWj4OEKCui8), [(2 de 3)](https://www.youtube.com/watch?v=NeY22d8QDtc) y [(3 de 3)](https://www.youtube.com/watch?v=RqvqYi4eQdI) | Pizarrón Verde | Teoría y ejemplos, para la potencia contra el factorial del ejercicio 3 a) (P4, ej. 10). |
+| Cauchy y D'Alembert | [30 - Criterio de Cauchy](https://www.youtube.com/watch?v=lhITjuIyTKM) y [31 - Criterio de D'Alambert](https://www.youtube.com/watch?v=qiKnq5QZfGg) | Mate & CBC | Clases cortas del CBC, una por criterio. |
+| Cauchy y D'Alembert | ⭐ [5 ejercicios de límites aplicando D'Alambert y Cauchy (parte 1)](https://www.youtube.com/watch?v=ezcJBF2hKQ0) | Mate & CBC | Práctica pura, con la raíz enésima de $n!$. |
+| Raíz enésima | [Límite de sucesiones: teorema de Cauchy](https://www.youtube.com/watch?v=MI5K4fj7tx0) | Tu Matematica | Raíces enésimas como las de los finales de 2018, 2023 y 2025 (P4, ej. 7 e–i). |
+| Raíz enésima | [La raíz enésima de c (demostración)](https://www.youtube.com/watch?v=kHS4ueLKLH0) | mate A | Por qué $\sqrt[n]{c} \to 1$, que se usa en todos los de arriba. |
+| Número e | ⭐ [Límites: uno elevado a infinito con la definición del número e](https://www.youtube.com/watch?v=hEGEVrKMVXk) | Casa Hipatia | $1^\infty$ armando $(1 + 1/x)^x$, que es el método de la cátedra (P4, ej. 9). |
+| Número e | [Número e, indeterminación 1 elevado a infinito](https://www.youtube.com/watch?v=JVG4Yi6u8Rc) | lasmatematicas.es | Más ejercicios; usa la fórmula atajo. |
+| Diferencia de raíces | [Ejercicio 01. Radicales](https://www.youtube.com/watch?v=fm5ANvsJceU) y [Ejercicio 03. Radicales](https://www.youtube.com/watch?v=JhFpTmYzGUs) | Matemático Compulsivo | $\sqrt{n^2+5n+1} - n$ con el conjugado (P4, ej. 6 g y h; finales de 2016 y 2018). |
+| Monótonas | [26 - Límites y teorema de sucesiones monótonas](https://www.youtube.com/watch?v=8l_nuaYKHiY) | Mate & CBC | Opcional: nunca salió en un final. |
+| Simulacro | [Práctica 3: Sucesiones (lista)](https://www.youtube.com/playlist?list=PLTFGa_OpvT12YuHr83vQiKbTS7CQoHMQM) y [ejercicio de sucesiones de un primer parcial](https://www.youtube.com/watch?v=X354JIBGBbo) | Flor Cutraro | Ejercicios de parcial de Análisis 66 (CBC), del mismo nivel. |
+| Repaso | [Guía 7: todo sobre sucesiones y series (clase en vivo)](https://www.youtube.com/watch?v=uDMdQdPYc1c) | NO ENTIENDO NADA | Clase larga de UBA XXI; saltá la parte de series. |
+
+---
+
 ## Orden sugerido
 
-1. **Práctica 4 (sucesiones)**, mínimos completos: es lo único que no llevás de los
-   parciales y son 10 de los 100 puntos en todos los finales.
+1. **Práctica 4 (sucesiones)**, mínimos completos, con los ⭐ de los videos: es lo único
+   que no llevás de los parciales y son 10 de los 100 puntos en todos los finales.
 2. **Dominio y asíntotas:** P3 14–16, P2 12 y P5 6–7. Después hacé solo el ejercicio 1 de
    los finales 1 a 11 de corrido.
 3. **Límites de funciones con L'Hôpital y exponente variable:** P8 6–8 y P5 13. Después,
