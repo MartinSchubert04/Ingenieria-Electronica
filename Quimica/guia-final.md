@@ -62,7 +62,8 @@ La numeración es la de `practicas/SERIE N_2C_2026.pdf`: **Clase N** = "para dis
 clase", **Casa N** = "para trabajar fuera de clase". `[ ]` = mínimo; **(final)** = calcado
 de una pregunta de final.
 
-Teoría: `Resumen-Parcial-1.md` (Series 1–4), `Resumen-Parcial-2.md` (5–7, con un banco de
+Teoría para el final, tema por tema: [Resumen-Final.md](Resumen-Final.md). Detalle:
+`Resumen-Parcial-1.md` (Series 1–4), `Resumen-Parcial-2.md` (5–7, con un banco de
 V/F) y `Resumen-Parcial-3.md` (8–10). Clases en `practicas/teoria/`.
 
 ### Serie 1 — Átomos
